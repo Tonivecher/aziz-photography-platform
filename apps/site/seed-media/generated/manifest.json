@@ -1,0 +1,810 @@
+{
+  "photos": [
+    {
+      "id": "pause",
+      "originalName": "photo-01.jpeg",
+      "variants": {
+        "avif": [
+          {
+            "width": 480,
+            "src": "/media/pause-480.avif"
+          },
+          {
+            "width": 854,
+            "src": "/media/pause-854.avif"
+          }
+        ],
+        "webp": [
+          {
+            "width": 480,
+            "src": "/media/pause-480.webp"
+          },
+          {
+            "width": 854,
+            "src": "/media/pause-854.webp"
+          }
+        ],
+        "fallback": "/media/pause-fallback.jpg",
+        "thumb": "/media/pause-thumb.webp"
+      },
+      "width": 854,
+      "height": 1280,
+      "titleRu": "Пауза",
+      "titleEn": "Pause",
+      "descriptionRu": "Кофе на ходу. Снято между делом.",
+      "descriptionEn": "Coffee on the move. Shot in passing.",
+      "altRu": "Мужчина с бумажным стаканом в ночном городе",
+      "altEn": "Man with a paper cup in the city at night",
+      "order": 0,
+      "featured": true
+    },
+    {
+      "id": "between-lights",
+      "originalName": "photo-02.jpeg",
+      "variants": {
+        "avif": [
+          {
+            "width": 480,
+            "src": "/media/between-lights-480.avif"
+          },
+          {
+            "width": 854,
+            "src": "/media/between-lights-854.avif"
+          }
+        ],
+        "webp": [
+          {
+            "width": 480,
+            "src": "/media/between-lights-480.webp"
+          },
+          {
+            "width": 854,
+            "src": "/media/between-lights-854.webp"
+          }
+        ],
+        "fallback": "/media/between-lights-fallback.jpg",
+        "thumb": "/media/between-lights-thumb.webp"
+      },
+      "width": 854,
+      "height": 1280,
+      "titleRu": "У фонаря",
+      "titleEn": "By the Lamp",
+      "descriptionRu": "",
+      "descriptionEn": "",
+      "altRu": "Мужчина у фонарного столба на вечерней улице",
+      "altEn": "Man leaning against a street lamp in the evening",
+      "order": 1,
+      "featured": false
+    },
+    {
+      "id": "night-route",
+      "originalName": "photo-03.jpeg",
+      "variants": {
+        "avif": [
+          {
+            "width": 480,
+            "src": "/media/night-route-480.avif"
+          },
+          {
+            "width": 854,
+            "src": "/media/night-route-854.avif"
+          }
+        ],
+        "webp": [
+          {
+            "width": 480,
+            "src": "/media/night-route-480.webp"
+          },
+          {
+            "width": 854,
+            "src": "/media/night-route-854.webp"
+          }
+        ],
+        "fallback": "/media/night-route-fallback.jpg",
+        "thumb": "/media/night-route-thumb.webp"
+      },
+      "width": 854,
+      "height": 1280,
+      "titleRu": "На велосипеде",
+      "titleEn": "On a Bicycle",
+      "descriptionRu": "Один кадр на пустой полосе.",
+      "descriptionEn": "One frame in an empty lane.",
+      "altRu": "Девушка на велосипеде ночью",
+      "altEn": "Young woman on a bicycle at night",
+      "order": 2,
+      "featured": true
+    },
+    {
+      "id": "no-stop",
+      "originalName": "photo-04.jpeg",
+      "variants": {
+        "avif": [
+          {
+            "width": 480,
+            "src": "/media/no-stop-480.avif"
+          },
+          {
+            "width": 854,
+            "src": "/media/no-stop-854.avif"
+          }
+        ],
+        "webp": [
+          {
+            "width": 480,
+            "src": "/media/no-stop-480.webp"
+          },
+          {
+            "width": 854,
+            "src": "/media/no-stop-854.webp"
+          }
+        ],
+        "fallback": "/media/no-stop-fallback.jpg",
+        "thumb": "/media/no-stop-thumb.webp"
+      },
+      "width": 854,
+      "height": 1280,
+      "titleRu": "На ходу",
+      "titleEn": "On the Move",
+      "descriptionRu": "",
+      "descriptionEn": "",
+      "altRu": "Женщина рядом с велосипедом на вечерней улице",
+      "altEn": "Woman beside a bicycle on an evening street",
+      "order": 3,
+      "featured": false
+    },
+    {
+      "id": "studio-man-full-length",
+      "originalName": "studio-man-full-length.jpg",
+      "variants": {
+        "avif": [
+          {
+            "width": 480,
+            "src": "/media/studio-man-full-length-480.avif"
+          },
+          {
+            "width": 960,
+            "src": "/media/studio-man-full-length-960.avif"
+          },
+          {
+            "width": 1440,
+            "src": "/media/studio-man-full-length-1440.avif"
+          },
+          {
+            "width": 1920,
+            "src": "/media/studio-man-full-length-1920.avif"
+          }
+        ],
+        "webp": [
+          {
+            "width": 480,
+            "src": "/media/studio-man-full-length-480.webp"
+          },
+          {
+            "width": 960,
+            "src": "/media/studio-man-full-length-960.webp"
+          },
+          {
+            "width": 1440,
+            "src": "/media/studio-man-full-length-1440.webp"
+          },
+          {
+            "width": 1920,
+            "src": "/media/studio-man-full-length-1920.webp"
+          }
+        ],
+        "fallback": "/media/studio-man-full-length-fallback.jpg",
+        "thumb": "/media/studio-man-full-length-thumb.webp"
+      },
+      "width": 4016,
+      "height": 6016,
+      "titleRu": "Мужской студийный портрет в полный рост",
+      "titleEn": "Full-length male studio portrait",
+      "descriptionRu": "",
+      "descriptionEn": "",
+      "altRu": "Мужчина в классическом костюме сидит в полный рост на белом студийном фоне",
+      "altEn": "Man in a classic suit seated full-length against a white studio background",
+      "order": 4,
+      "featured": false
+    },
+    {
+      "id": "studio-man-seated",
+      "originalName": "studio-man-seated.jpg",
+      "variants": {
+        "avif": [
+          {
+            "width": 480,
+            "src": "/media/studio-man-seated-480.avif"
+          },
+          {
+            "width": 960,
+            "src": "/media/studio-man-seated-960.avif"
+          },
+          {
+            "width": 1440,
+            "src": "/media/studio-man-seated-1440.avif"
+          },
+          {
+            "width": 1920,
+            "src": "/media/studio-man-seated-1920.avif"
+          }
+        ],
+        "webp": [
+          {
+            "width": 480,
+            "src": "/media/studio-man-seated-480.webp"
+          },
+          {
+            "width": 960,
+            "src": "/media/studio-man-seated-960.webp"
+          },
+          {
+            "width": 1440,
+            "src": "/media/studio-man-seated-1440.webp"
+          },
+          {
+            "width": 1920,
+            "src": "/media/studio-man-seated-1920.webp"
+          }
+        ],
+        "fallback": "/media/studio-man-seated-fallback.jpg",
+        "thumb": "/media/studio-man-seated-thumb.webp"
+      },
+      "width": 4016,
+      "height": 6016,
+      "titleRu": "Мужской студийный портрет сидя",
+      "titleEn": "Seated male studio portrait",
+      "descriptionRu": "",
+      "descriptionEn": "",
+      "altRu": "Мужчина в тёмном костюме сидит на стуле во время студийной портретной съёмки",
+      "altEn": "Man in a dark suit seated on a chair during a studio portrait session",
+      "order": 5,
+      "featured": false
+    },
+    {
+      "id": "studio-man-crossed-legs",
+      "originalName": "studio-man-crossed-legs.jpg",
+      "variants": {
+        "avif": [
+          {
+            "width": 480,
+            "src": "/media/studio-man-crossed-legs-480.avif"
+          },
+          {
+            "width": 960,
+            "src": "/media/studio-man-crossed-legs-960.avif"
+          },
+          {
+            "width": 1440,
+            "src": "/media/studio-man-crossed-legs-1440.avif"
+          },
+          {
+            "width": 1920,
+            "src": "/media/studio-man-crossed-legs-1920.avif"
+          }
+        ],
+        "webp": [
+          {
+            "width": 480,
+            "src": "/media/studio-man-crossed-legs-480.webp"
+          },
+          {
+            "width": 960,
+            "src": "/media/studio-man-crossed-legs-960.webp"
+          },
+          {
+            "width": 1440,
+            "src": "/media/studio-man-crossed-legs-1440.webp"
+          },
+          {
+            "width": 1920,
+            "src": "/media/studio-man-crossed-legs-1920.webp"
+          }
+        ],
+        "fallback": "/media/studio-man-crossed-legs-fallback.jpg",
+        "thumb": "/media/studio-man-crossed-legs-thumb.webp"
+      },
+      "width": 4016,
+      "height": 6016,
+      "titleRu": "Мужской студийный портрет в классическом костюме",
+      "titleEn": "Male studio portrait in a classic suit",
+      "descriptionRu": "",
+      "descriptionEn": "",
+      "altRu": "Мужчина в классическом костюме сидит со скрещёнными ногами на белом фоне",
+      "altEn": "Man in a classic suit seated with crossed legs against a white background",
+      "order": 6,
+      "featured": false
+    },
+    {
+      "id": "quiet-line",
+      "originalName": "photo-05.jpeg",
+      "variants": {
+        "avif": [
+          {
+            "width": 480,
+            "src": "/media/quiet-line-480.avif"
+          },
+          {
+            "width": 854,
+            "src": "/media/quiet-line-854.avif"
+          }
+        ],
+        "webp": [
+          {
+            "width": 480,
+            "src": "/media/quiet-line-480.webp"
+          },
+          {
+            "width": 854,
+            "src": "/media/quiet-line-854.webp"
+          }
+        ],
+        "fallback": "/media/quiet-line-fallback.jpg",
+        "thumb": "/media/quiet-line-thumb.webp"
+      },
+      "width": 854,
+      "height": 1280,
+      "titleRu": "У воды",
+      "titleEn": "By the Water",
+      "descriptionRu": "",
+      "descriptionEn": "",
+      "altRu": "Женщина в чёрном платье у воды",
+      "altEn": "Woman in a black dress by the water",
+      "order": 7,
+      "featured": false
+    },
+    {
+      "id": "first-snow",
+      "originalName": "photo-06.jpeg",
+      "variants": {
+        "avif": [
+          {
+            "width": 480,
+            "src": "/media/first-snow-480.avif"
+          },
+          {
+            "width": 854,
+            "src": "/media/first-snow-854.avif"
+          }
+        ],
+        "webp": [
+          {
+            "width": 480,
+            "src": "/media/first-snow-480.webp"
+          },
+          {
+            "width": 854,
+            "src": "/media/first-snow-854.webp"
+          }
+        ],
+        "fallback": "/media/first-snow-fallback.jpg",
+        "thumb": "/media/first-snow-thumb.webp"
+      },
+      "width": 854,
+      "height": 1280,
+      "titleRu": "Первый снег",
+      "titleEn": "First Snow",
+      "descriptionRu": "Вспышка, снег и один проход.",
+      "descriptionEn": "Flash, snow, one pass.",
+      "altRu": "Человек с камерой идёт по заснеженной улице",
+      "altEn": "Person with a camera walking down a snowy street",
+      "order": 8,
+      "featured": true
+    },
+    {
+      "id": "city-light",
+      "originalName": "photo-07.jpeg",
+      "variants": {
+        "avif": [
+          {
+            "width": 480,
+            "src": "/media/city-light-480.avif"
+          },
+          {
+            "width": 853,
+            "src": "/media/city-light-853.avif"
+          }
+        ],
+        "webp": [
+          {
+            "width": 480,
+            "src": "/media/city-light-480.webp"
+          },
+          {
+            "width": 853,
+            "src": "/media/city-light-853.webp"
+          }
+        ],
+        "fallback": "/media/city-light-fallback.jpg",
+        "thumb": "/media/city-light-thumb.webp"
+      },
+      "width": 853,
+      "height": 1280,
+      "titleRu": "Белое пальто",
+      "titleEn": "White Coat",
+      "descriptionRu": "",
+      "descriptionEn": "",
+      "altRu": "Девушка в белой зимней одежде ночью",
+      "altEn": "Young woman in white winter clothing at night",
+      "order": 9,
+      "featured": false
+    },
+    {
+      "id": "red-line",
+      "originalName": "photo-09.jpg",
+      "variants": {
+        "avif": [
+          {
+            "width": 480,
+            "src": "/media/red-line-480.avif"
+          },
+          {
+            "width": 960,
+            "src": "/media/red-line-960.avif"
+          },
+          {
+            "width": 1440,
+            "src": "/media/red-line-1440.avif"
+          },
+          {
+            "width": 1920,
+            "src": "/media/red-line-1920.avif"
+          }
+        ],
+        "webp": [
+          {
+            "width": 480,
+            "src": "/media/red-line-480.webp"
+          },
+          {
+            "width": 960,
+            "src": "/media/red-line-960.webp"
+          },
+          {
+            "width": 1440,
+            "src": "/media/red-line-1440.webp"
+          },
+          {
+            "width": 1920,
+            "src": "/media/red-line-1920.webp"
+          }
+        ],
+        "fallback": "/media/red-line-fallback.jpg",
+        "thumb": "/media/red-line-thumb.webp"
+      },
+      "width": 3808,
+      "height": 5712,
+      "titleRu": "Красная лента",
+      "titleEn": "Red Ribbon",
+      "descriptionRu": "",
+      "descriptionEn": "",
+      "altRu": "Девушка с красной розой и лентой оборачивается на улице",
+      "altEn": "Woman with a red rose and ribbon turning on the street",
+      "order": 10,
+      "featured": false
+    },
+    {
+      "id": "studio-couple-colour",
+      "originalName": "studio-couple-colour.jpg",
+      "variants": {
+        "avif": [
+          {
+            "width": 480,
+            "src": "/media/studio-couple-colour-480.avif"
+          },
+          {
+            "width": 960,
+            "src": "/media/studio-couple-colour-960.avif"
+          },
+          {
+            "width": 1440,
+            "src": "/media/studio-couple-colour-1440.avif"
+          },
+          {
+            "width": 1920,
+            "src": "/media/studio-couple-colour-1920.avif"
+          }
+        ],
+        "webp": [
+          {
+            "width": 480,
+            "src": "/media/studio-couple-colour-480.webp"
+          },
+          {
+            "width": 960,
+            "src": "/media/studio-couple-colour-960.webp"
+          },
+          {
+            "width": 1440,
+            "src": "/media/studio-couple-colour-1440.webp"
+          },
+          {
+            "width": 1920,
+            "src": "/media/studio-couple-colour-1920.webp"
+          }
+        ],
+        "fallback": "/media/studio-couple-colour-fallback.jpg",
+        "thumb": "/media/studio-couple-colour-thumb.webp"
+      },
+      "width": 4016,
+      "height": 6016,
+      "titleRu": "Парный студийный портрет в деловых образах",
+      "titleEn": "Couple studio portrait in tailored looks",
+      "descriptionRu": "",
+      "descriptionEn": "",
+      "altRu": "Мужчина и женщина в деловых образах позируют для цветного студийного портрета",
+      "altEn": "Man and woman in tailored looks posing for a colour studio portrait",
+      "order": 11,
+      "featured": false
+    },
+    {
+      "id": "studio-couple-monochrome-close",
+      "originalName": "studio-couple-monochrome-close.jpg",
+      "variants": {
+        "avif": [
+          {
+            "width": 480,
+            "src": "/media/studio-couple-monochrome-close-480.avif"
+          },
+          {
+            "width": 960,
+            "src": "/media/studio-couple-monochrome-close-960.avif"
+          },
+          {
+            "width": 1440,
+            "src": "/media/studio-couple-monochrome-close-1440.avif"
+          },
+          {
+            "width": 1920,
+            "src": "/media/studio-couple-monochrome-close-1920.avif"
+          }
+        ],
+        "webp": [
+          {
+            "width": 480,
+            "src": "/media/studio-couple-monochrome-close-480.webp"
+          },
+          {
+            "width": 960,
+            "src": "/media/studio-couple-monochrome-close-960.webp"
+          },
+          {
+            "width": 1440,
+            "src": "/media/studio-couple-monochrome-close-1440.webp"
+          },
+          {
+            "width": 1920,
+            "src": "/media/studio-couple-monochrome-close-1920.webp"
+          }
+        ],
+        "fallback": "/media/studio-couple-monochrome-close-fallback.jpg",
+        "thumb": "/media/studio-couple-monochrome-close-thumb.webp"
+      },
+      "width": 4016,
+      "height": 6016,
+      "titleRu": "Чёрно-белый парный портрет крупным планом",
+      "titleEn": "Close monochrome couple portrait",
+      "descriptionRu": "",
+      "descriptionEn": "",
+      "altRu": "Чёрно-белый студийный портрет мужчины и женщины, смотрящих друг на друга",
+      "altEn": "Monochrome studio portrait of a man and woman looking at each other",
+      "order": 12,
+      "featured": false
+    },
+    {
+      "id": "studio-couple-monochrome-full",
+      "originalName": "studio-couple-monochrome-full.jpg",
+      "variants": {
+        "avif": [
+          {
+            "width": 480,
+            "src": "/media/studio-couple-monochrome-full-480.avif"
+          },
+          {
+            "width": 960,
+            "src": "/media/studio-couple-monochrome-full-960.avif"
+          },
+          {
+            "width": 1440,
+            "src": "/media/studio-couple-monochrome-full-1440.avif"
+          },
+          {
+            "width": 1920,
+            "src": "/media/studio-couple-monochrome-full-1920.avif"
+          }
+        ],
+        "webp": [
+          {
+            "width": 480,
+            "src": "/media/studio-couple-monochrome-full-480.webp"
+          },
+          {
+            "width": 960,
+            "src": "/media/studio-couple-monochrome-full-960.webp"
+          },
+          {
+            "width": 1440,
+            "src": "/media/studio-couple-monochrome-full-1440.webp"
+          },
+          {
+            "width": 1920,
+            "src": "/media/studio-couple-monochrome-full-1920.webp"
+          }
+        ],
+        "fallback": "/media/studio-couple-monochrome-full-fallback.jpg",
+        "thumb": "/media/studio-couple-monochrome-full-thumb.webp"
+      },
+      "width": 4016,
+      "height": 6016,
+      "titleRu": "Чёрно-белый парный портрет в полный рост",
+      "titleEn": "Full-length monochrome couple portrait",
+      "descriptionRu": "",
+      "descriptionEn": "",
+      "altRu": "Мужчина и женщина позируют в полный рост для чёрно-белого студийного портрета",
+      "altEn": "Man and woman posing full-length for a monochrome studio portrait",
+      "order": 13,
+      "featured": false
+    },
+    {
+      "id": "studio-woman-monochrome-rest",
+      "originalName": "studio-woman-monochrome-rest.jpg",
+      "variants": {
+        "avif": [
+          {
+            "width": 480,
+            "src": "/media/studio-woman-monochrome-rest-480.avif"
+          },
+          {
+            "width": 960,
+            "src": "/media/studio-woman-monochrome-rest-960.avif"
+          },
+          {
+            "width": 1440,
+            "src": "/media/studio-woman-monochrome-rest-1440.avif"
+          },
+          {
+            "width": 1920,
+            "src": "/media/studio-woman-monochrome-rest-1920.avif"
+          }
+        ],
+        "webp": [
+          {
+            "width": 480,
+            "src": "/media/studio-woman-monochrome-rest-480.webp"
+          },
+          {
+            "width": 960,
+            "src": "/media/studio-woman-monochrome-rest-960.webp"
+          },
+          {
+            "width": 1440,
+            "src": "/media/studio-woman-monochrome-rest-1440.webp"
+          },
+          {
+            "width": 1920,
+            "src": "/media/studio-woman-monochrome-rest-1920.webp"
+          }
+        ],
+        "fallback": "/media/studio-woman-monochrome-rest-fallback.jpg",
+        "thumb": "/media/studio-woman-monochrome-rest-thumb.webp"
+      },
+      "width": 4016,
+      "height": 6016,
+      "titleRu": "Чёрно-белый женский студийный портрет сидя",
+      "titleEn": "Seated monochrome female studio portrait",
+      "descriptionRu": "",
+      "descriptionEn": "",
+      "altRu": "Женщина в светлом образе сидит на полу во время чёрно-белой студийной съёмки",
+      "altEn": "Woman in a light outfit seated on the floor during a monochrome studio session",
+      "order": 14,
+      "featured": false
+    },
+    {
+      "id": "studio-woman-monochrome-smile",
+      "originalName": "studio-woman-monochrome-smile.jpg",
+      "variants": {
+        "avif": [
+          {
+            "width": 480,
+            "src": "/media/studio-woman-monochrome-smile-480.avif"
+          },
+          {
+            "width": 960,
+            "src": "/media/studio-woman-monochrome-smile-960.avif"
+          },
+          {
+            "width": 1440,
+            "src": "/media/studio-woman-monochrome-smile-1440.avif"
+          },
+          {
+            "width": 1920,
+            "src": "/media/studio-woman-monochrome-smile-1920.avif"
+          }
+        ],
+        "webp": [
+          {
+            "width": 480,
+            "src": "/media/studio-woman-monochrome-smile-480.webp"
+          },
+          {
+            "width": 960,
+            "src": "/media/studio-woman-monochrome-smile-960.webp"
+          },
+          {
+            "width": 1440,
+            "src": "/media/studio-woman-monochrome-smile-1440.webp"
+          },
+          {
+            "width": 1920,
+            "src": "/media/studio-woman-monochrome-smile-1920.webp"
+          }
+        ],
+        "fallback": "/media/studio-woman-monochrome-smile-fallback.jpg",
+        "thumb": "/media/studio-woman-monochrome-smile-thumb.webp"
+      },
+      "width": 4016,
+      "height": 6016,
+      "titleRu": "Чёрно-белый женский портрет в светлом образе",
+      "titleEn": "Monochrome female portrait in a light outfit",
+      "descriptionRu": "",
+      "descriptionEn": "",
+      "altRu": "Улыбающаяся женщина в светлом образе позирует сидя на студийном фоне",
+      "altEn": "Smiling woman in a light outfit posing seated against a studio background",
+      "order": 15,
+      "featured": false
+    },
+    {
+      "id": "studio-woman-monochrome-profile",
+      "originalName": "studio-woman-monochrome-profile.jpg",
+      "variants": {
+        "avif": [
+          {
+            "width": 480,
+            "src": "/media/studio-woman-monochrome-profile-480.avif"
+          },
+          {
+            "width": 960,
+            "src": "/media/studio-woman-monochrome-profile-960.avif"
+          },
+          {
+            "width": 1440,
+            "src": "/media/studio-woman-monochrome-profile-1440.avif"
+          },
+          {
+            "width": 1920,
+            "src": "/media/studio-woman-monochrome-profile-1920.avif"
+          }
+        ],
+        "webp": [
+          {
+            "width": 480,
+            "src": "/media/studio-woman-monochrome-profile-480.webp"
+          },
+          {
+            "width": 960,
+            "src": "/media/studio-woman-monochrome-profile-960.webp"
+          },
+          {
+            "width": 1440,
+            "src": "/media/studio-woman-monochrome-profile-1440.webp"
+          },
+          {
+            "width": 1920,
+            "src": "/media/studio-woman-monochrome-profile-1920.webp"
+          }
+        ],
+        "fallback": "/media/studio-woman-monochrome-profile-fallback.jpg",
+        "thumb": "/media/studio-woman-monochrome-profile-thumb.webp"
+      },
+      "width": 4016,
+      "height": 6016,
+      "titleRu": "Чёрно-белый женский студийный портрет в профиль",
+      "titleEn": "Monochrome female studio portrait in profile",
+      "descriptionRu": "",
+      "descriptionEn": "",
+      "altRu": "Женщина с закрытыми глазами позирует в профиль для чёрно-белого студийного портрета",
+      "altEn": "Woman with closed eyes posing in profile for a monochrome studio portrait",
+      "order": 16,
+      "featured": false
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "name": "aziz-photography-platform",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Production photography portfolio, Telegram lead bot, and owner-operated gallery platform",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "test": "npm run test:site && npm run test:bot",
+    "test:site": "npm --prefix apps/site test",
+    "test:bot": "npm --prefix apps/bot test",
+    "typecheck": "npm --prefix apps/site run typecheck",
+    "build": "npm --prefix apps/site run build",
+    "check": "npm run build && npm run test"
+  }
+}

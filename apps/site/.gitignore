@@ -1,0 +1,12 @@
+node_modules/
+dist/
+.env
+data/
+seed-media/generated/*
+!seed-media/generated/manifest.json
+*.log
+.DS_Store
+coverage/
+work/
+outputs/
+.seo-cache/

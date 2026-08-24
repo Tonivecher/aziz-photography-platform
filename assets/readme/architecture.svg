@@ -1,0 +1,96 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="620" viewBox="0 0 1200 620" role="img" aria-labelledby="title desc">
+  <title id="title">AZIZ Photography Platform architecture</title>
+  <desc id="desc">Two production flows: a visitor books through the website and Telegram bot, while the owner manages gallery photos through an authenticated localhost API owned by the website.</desc>
+  <defs>
+    <marker id="arrow-light" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto">
+      <path d="M0 0L10 5L0 10Z" fill="#f4f1ea"/>
+    </marker>
+    <marker id="arrow-red" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto">
+      <path d="M0 0L10 5L0 10Z" fill="#ef5b50"/>
+    </marker>
+    <style>
+      .sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; }
+      .mono { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; }
+      .label { font-size: 18px; letter-spacing: 2px; fill: #9a9da3; }
+      .title { font-size: 46px; font-weight: 650; fill: #f4f1ea; }
+      .box-title { font-size: 24px; font-weight: 650; fill: #f4f1ea; }
+      .box-copy { font-size: 18px; fill: #b8bac0; }
+      .box-title-dark { font-size: 24px; font-weight: 650; fill: #0d0f12; }
+      .box-copy-dark { font-size: 18px; fill: #4b4e54; }
+    </style>
+  </defs>
+
+  <rect width="1200" height="620" rx="30" fill="#0d0f12"/>
+  <circle cx="58" cy="58" r="6" fill="#ef5b50"/>
+  <text class="mono label" x="78" y="64">AZIZ / PRODUCTION SYSTEM</text>
+  <text class="sans title" x="54" y="128">Сайт, бот и галерея работают как одна система</text>
+
+  <text class="mono label" x="54" y="188">ПУБЛИЧНЫЙ МАРШРУТ</text>
+
+  <g transform="translate(54 212)">
+    <rect width="220" height="116" rx="18" fill="#171a1f" stroke="#3a3e46"/>
+    <text class="sans box-title" x="24" y="46">Клиент</text>
+    <text class="sans box-copy" x="24" y="78">смотрит портфолио</text>
+    <text class="sans box-copy" x="24" y="101">и выбирает съёмку</text>
+  </g>
+
+  <g transform="translate(348 212)">
+    <rect width="220" height="116" rx="18" fill="#f4f1ea"/>
+    <text class="sans box-title-dark" x="24" y="46">Web-сайт</text>
+    <text class="sans box-copy-dark" x="24" y="78">галерея, SEO, CTA</text>
+    <text class="sans box-copy-dark" x="24" y="101">RU / EN, light / dark</text>
+  </g>
+
+  <g transform="translate(642 212)">
+    <rect width="220" height="116" rx="18" fill="#171a1f" stroke="#ef5b50"/>
+    <text class="sans box-title" x="24" y="46">Telegram-бот</text>
+    <text class="sans box-copy" x="24" y="78">короткая заявка</text>
+    <text class="sans box-copy" x="24" y="101">и источник перехода</text>
+  </g>
+
+  <g transform="translate(936 212)">
+    <rect width="210" height="116" rx="18" fill="#171a1f" stroke="#3a3e46"/>
+    <text class="sans box-title" x="24" y="46">Азиз</text>
+    <text class="sans box-copy" x="24" y="78">получает лид</text>
+    <text class="sans box-copy" x="24" y="101">и меняет статус</text>
+  </g>
+
+  <path d="M274 270H332" stroke="#f4f1ea" stroke-width="2" marker-end="url(#arrow-light)"/>
+  <path d="M568 270H626" stroke="#ef5b50" stroke-width="2.5" marker-end="url(#arrow-red)"/>
+  <path d="M862 270H920" stroke="#f4f1ea" stroke-width="2" marker-end="url(#arrow-light)"/>
+
+  <line x1="54" y1="370" x2="1146" y2="370" stroke="#2d3036"/>
+  <text class="mono label" x="54" y="416">OWNER-ONLY PHOTO FLOW</text>
+
+  <g transform="translate(54 442)">
+    <rect width="244" height="122" rx="18" fill="#171a1f" stroke="#3a3e46"/>
+    <text class="sans box-title" x="24" y="46">Фото в Telegram</text>
+    <text class="sans box-copy" x="24" y="78">owner ID + draft</text>
+    <text class="sans box-copy" x="24" y="103">publish / hide / delete</text>
+  </g>
+
+  <g transform="translate(372 442)">
+    <rect width="244" height="122" rx="18" fill="#171a1f" stroke="#ef5b50"/>
+    <text class="sans box-title" x="24" y="46">Localhost API</text>
+    <text class="sans box-copy" x="24" y="78">Bearer + rate limit</text>
+    <text class="sans box-copy" x="24" y="103">public route = 404</text>
+  </g>
+
+  <g transform="translate(690 442)">
+    <rect width="244" height="122" rx="18" fill="#171a1f" stroke="#3a3e46"/>
+    <text class="sans box-title" x="24" y="46">Website service</text>
+    <text class="sans box-copy" x="24" y="78">SQLite + image pipeline</text>
+    <text class="sans box-copy" x="24" y="103">AVIF / WebP / JPEG</text>
+  </g>
+
+  <g transform="translate(1008 442)">
+    <rect width="138" height="122" rx="18" fill="#f4f1ea"/>
+    <text class="sans box-title-dark" x="20" y="46">Галерея</text>
+    <text class="sans box-copy-dark" x="20" y="78">только после</text>
+    <text class="sans box-copy-dark" x="20" y="103">публикации</text>
+  </g>
+
+  <path d="M298 503H356" stroke="#ef5b50" stroke-width="2.5" marker-end="url(#arrow-red)"/>
+  <path d="M616 503H674" stroke="#ef5b50" stroke-width="2.5" marker-end="url(#arrow-red)"/>
+  <path d="M934 503H992" stroke="#ef5b50" stroke-width="2.5" marker-end="url(#arrow-red)"/>
+</svg>
